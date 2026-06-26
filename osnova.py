@@ -353,8 +353,8 @@ if __name__ == '__main__':
 
     plt.figure(figsize=(6, 3.5))
     plt.plot(eps, sig, '-', linewidth=2)
-    plt.xlabel('Интенсивность макродеформации $\epsilon_{vM}$')
-    plt.ylabel('Напряжение $\sigma_{vM}$, МПа')
+    plt.xlabel('Интенсивность деформации')
+    plt.ylabel('Интенсивность напряжения, МПа')
     plt.title('Кривая деформирования бикристалла')
     plt.grid(True, linestyle='--')
     plt.show()
