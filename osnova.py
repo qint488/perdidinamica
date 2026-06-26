@@ -39,7 +39,7 @@ for i in range(12):
     b_fcc[i] /= np.linalg.norm(b_fcc[i])
     n_fcc[i] /= np.linalg.norm(n_fcc[i])
 
-gamma_0 = 1e-3
+gamma_0 = 2e-5#1e-3
 n_exponent = 20.0
 
 def build_elastic_tensor(c11, c12, c44):
@@ -348,8 +348,8 @@ class PeridynamicBicrystal:
         plt.show()
 
 if __name__ == '__main__':
-    model = PeridynamicBicrystal(n_ferrite_x=6, n_austenite_x=6, n_y=6, n_z=6, spacing=1.0, horizon_factor=2)
-    eps, sig = model.run_solve(steps=5000)
+    model = PeridynamicBicrystal(n_ferrite_x=5, n_austenite_x=5, n_y=10, n_z=10, spacing=1.0, horizon_factor=2)
+    eps, sig = model.run_solve(steps=10000)
 
     plt.figure(figsize=(6, 3.5))
     plt.plot(eps, sig, '-', linewidth=2)
